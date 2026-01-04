@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #7311d4;
+  --color-primary-dark: #5a0ba8;
+  --color-background-light: #f7f6f8;
+  --color-background-dark: #191022;
+  --color-card-dark: #261933;
+  --color-card-darker: #2d1b3e;
+  --color-accent: #ad92c9;
+  
+  --font-display: "Space Grotesk", sans-serif;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 10s linear infinite;
+  --animate-spin-reverse-slow: spin 15s linear infinite reverse;
+
+  @keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+  }
+}
+
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .glass-panel {
+    background: rgba(45, 27, 62, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(115, 17, 212, 0.2);
+  }
+
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .rotate-y-12 {
+    transform: rotateY(12deg);
+  }
+  
+  .hover\:rotate-y-0:hover {
+    transform: rotateY(0deg);
+  }
+}
+
+body {
+  font-family: var(--font-display);
+  background-color: var(--color-background-dark);
+  color: white;
+}

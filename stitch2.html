@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Game Details - Cyber Odyssey 2077</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#7311d4",
+                        "background-light": "#f7f6f8",
+                        "background-dark": "#191022",
+                        "card-dark": "#2d1b3e",
+                        "text-secondary": "#ad92c9"
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for webkit browsers */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #191022;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #362348;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #7311d4;
+        }
+
+        /* Glassmorphism utility */
+        .glass-panel {
+            background: rgba(45, 27, 62, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(115, 17, 212, 0.2);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark font-display text-gray-900 dark:text-white antialiased selection:bg-primary selection:text-white">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <header class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass-panel border-b-0">
+            <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-center justify-between h-20">
+                    <div class="flex items-center gap-8">
+                        <a class="flex items-center gap-3 text-white group" href="#">
+                            <div
+                                class="size-10 bg-primary rounded-lg flex items-center justify-center text-white group-hover:scale-110 transition-transform">
+                                <span class="material-symbols-outlined !text-[28px]">sports_esports</span>
+                            </div>
+                            <span class="text-xl font-bold tracking-tight uppercase">GameWorld</span>
+                        </a>
+                        <nav class="hidden md:flex items-center gap-8 ml-8">
+                            <a class="text-white/80 hover:text-white text-sm font-medium transition-colors"
+                                href="#">Store</a>
+                            <a class="text-white/80 hover:text-white text-sm font-medium transition-colors"
+                                href="#">Library</a>
+                            <a class="text-white/80 hover:text-white text-sm font-medium transition-colors"
+                                href="#">Community</a>
+                        </nav>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <div class="hidden lg:flex items-center relative">
+                            <span class="material-symbols-outlined absolute left-3 text-text-secondary">search</span>
+                            <input
+                                class="bg-[#362348]/50 border-none rounded-full py-2 pl-10 pr-4 text-sm text-white focus:ring-2 focus:ring-primary w-64 placeholder:text-text-secondary transition-all"
+                                placeholder="Search games..." type="text" />
+                        </div>
+                        <div class="flex items-center gap-3 border-l border-white/10 pl-4 ml-2">
+                            <button class="flex items-center gap-2 text-white/90 hover:text-white">
+                                <span class="material-symbols-outlined">notifications</span>
+                            </button>
+                            <div class="h-8 w-8 rounded-full bg-gradient-to-tr from-primary to-blue-500 p-[2px]">
+                                <img alt="User Avatar" class="rounded-full h-full w-full object-cover"
+                                    data-alt="User avatar placeholder"
+                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB6OVQgzEMNHHEAKyh1WOD8XLgAYPHS3aCXMi4caC9ImBlsFEj8Pu3QUm3ksZAxbagumKxwhYm1T5L7vsxMzIWU2sYhe8Japf_2ED5sg1qxl2-ACKbrhecAUCWWRcURSVk65jg0xy4HYf_ThZSoMLkeec_-kZBwexIW5SVqJ1U1tdniHFzR6fmX1jNXjoBVeQpXSiXXy3qK_5FZamuuSuWSyCP-COzu_3IIDFifo-XAb8xwsByysnkgYbt8oOKL1CtAD38ibR11O6c" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <!-- Hero Section -->
+        <div class="relative min-h-[85vh] w-full flex items-end pb-20 pt-32 lg:pt-0 overflow-hidden">
+            <!-- Background Image/Video Placeholder -->
+            <div class="absolute inset-0 z-0">
+                <div class="w-full h-full bg-cover bg-center"
+                    data-alt="Futuristic cyberpunk city street at night with neon lights and rain"
+                    style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuApLqa1Zl9nkOL_qUb1qA5WzxvS1pV3HpJ9-AOyZ9MThnSz8jBYKsjS2yyUOl3q9NntQsYfEn2tYIgYXJrpYkKnQG3B_l4N-OKiMmdDiw1S3Wxozj6sh4T16M0cT_7UhgiK53s-JRSHIN-Izp8oFX5lI6ORi1q8nWxYZzz7GJJ7Kik3Y1eAGMMDw464qJTNzAES3F8Ny2is13LoLldMo11oCRcPZ1AMPV88vpQLhjdGADyS5MW5fbyr5addi2QCiF_2yjkI8aPtGnM');">
+                </div>
+                <!-- Gradient Overlay -->
+                <div
+                    class="absolute inset-0 bg-gradient-to-t from-background-dark via-background-dark/60 to-transparent">
+                </div>
+                <div class="absolute inset-0 bg-gradient-to-r from-background-dark/90 via-transparent to-transparent">
+                </div>
+            </div>
+            <div
+                class="relative z-10 w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-end gap-12">
+                <div class="flex-1 space-y-6 max-w-2xl">
+                    <div class="flex items-center gap-3">
+                        <span
+                            class="px-3 py-1 bg-primary/20 text-primary border border-primary/30 rounded text-xs font-bold uppercase tracking-wider">RPG</span>
+                        <span
+                            class="px-3 py-1 bg-white/10 text-white/80 border border-white/10 rounded text-xs font-bold uppercase tracking-wider">Open
+                            World</span>
+                        <span
+                            class="px-3 py-1 bg-white/10 text-white/80 border border-white/10 rounded text-xs font-bold uppercase tracking-wider">Cyberpunk</span>
+                    </div>
+                    <h1
+                        class="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-[0.9] tracking-tighter uppercase drop-shadow-2xl">
+                        Cyber<br /><span
+                            class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-purple-400">Odyssey</span>
+                        2077
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-300 font-light max-w-xl leading-relaxed">
+                        Immerse yourself in the neon-drenched streets of Neo-Tokyo. Modify your body, hack the
+                        mainframe, and survive the corporate wars in the most anticipated RPG of the decade.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-4 pt-4">
+                        <button
+                            class="group flex items-center justify-center gap-2 h-14 px-8 bg-primary hover:bg-primary/90 text-white rounded-lg font-bold text-lg transition-all shadow-[0_0_20px_rgba(115,17,212,0.5)] hover:shadow-[0_0_30px_rgba(115,17,212,0.7)]">
+                            <span class="material-symbols-outlined fill-1">shopping_cart</span>
+                            <span>Buy Now $59.99</span>
+                        </button>
+                        <button
+                            class="flex items-center justify-center gap-2 h-14 px-8 bg-white/10 hover:bg-white/20 text-white border border-white/10 rounded-lg font-bold text-lg transition-all backdrop-blur-sm">
+                            <span class="material-symbols-outlined">play_arrow</span>
+                            <span>Watch Trailer</span>
+                        </button>
+                        <button
+                            class="flex items-center justify-center size-14 bg-white/5 hover:bg-white/10 text-white border border-white/10 rounded-lg transition-all backdrop-blur-sm"
+                            title="Add to Wishlist">
+                            <span class="material-symbols-outlined">favorite</span>
+                        </button>
+                    </div>
+                </div>
+                <!-- Circular Rating Widget -->
+                <div class="hidden lg:flex flex-col items-center gap-4 animate-fade-in-up">
+                    <div class="relative size-32 flex items-center justify-center">
+                        <svg class="size-full -rotate-90" viewbox="0 0 36 36">
+                            <path class="text-[#362348]"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
+                                fill="none" stroke="currentColor" stroke-width="3"></path>
+                            <path class="text-primary drop-shadow-[0_0_10px_rgba(115,17,212,0.8)]"
+                                d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"
+                                fill="none" stroke="currentColor" stroke-dasharray="92, 100" stroke-width="3"></path>
+                        </svg>
+                        <div class="absolute flex flex-col items-center">
+                            <span class="text-4xl font-black text-white">92</span>
+                            <span class="text-[10px] uppercase tracking-widest text-text-secondary">Metascore</span>
+                        </div>
+                    </div>
+                    <div
+                        class="flex items-center gap-2 text-sm text-text-secondary bg-[#362348]/50 px-4 py-2 rounded-full border border-white/5">
+                        <span class="material-symbols-outlined text-yellow-400 text-lg">star</span>
+                        <span class="text-white font-bold">4.8</span>
+                        <span>(12k Reviews)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Main Content Area -->
+        <div
+            class="relative z-20 w-full max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col lg:flex-row gap-12">
+            <!-- Left Column: Details -->
+            <div class="flex-1 flex flex-col gap-16">
+                <!-- Media Gallery -->
+                <section>
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="text-2xl font-bold text-white flex items-center gap-2">
+                            <span class="material-symbols-outlined text-primary">photo_library</span>
+                            Media Gallery
+                        </h2>
+                        <a class="text-primary hover:text-white text-sm font-medium transition-colors" href="#">View
+                            All</a>
+                    </div>
+                    <div class="grid grid-cols-4 gap-4 h-96">
+                        <div
+                            class="col-span-3 row-span-2 relative group rounded-xl overflow-hidden cursor-pointer border border-white/5">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Action shot of a futuristic character riding a motorcycle"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCz9MR-kQE00iBsTYL4WA_IXZw8qHRu2ah9E4MePNvuu5ArlavGCNGX-QMLTqmAfiUqVMI24txQWFH_SxEz6OAMmUFbY_8gZfEZfvT8P-KrhWS_doCmPOTjJp7lWkvqLU9zUFS6ab2_zATCwMFSScJvvvX9AAnue5E2A-i-uoDrLupLTZ2QLshO4LxbL1B2T-8tZdONrUKXEZIwp7G5evi_qUmBSE-3xY45ReasWNDWFJGaEF2fFkHJegey208fp3-geBoKu-HCffQ');">
+                            </div>
+                            <div class="absolute inset-0 bg-black/20 group-hover:bg-transparent transition-colors">
+                            </div>
+                            <div class="absolute bottom-4 left-4">
+                                <span
+                                    class="bg-black/60 backdrop-blur-md text-white text-xs px-2 py-1 rounded">Gameplay</span>
+                            </div>
+                        </div>
+                        <div
+                            class="col-span-1 row-span-1 relative group rounded-xl overflow-hidden cursor-pointer border border-white/5">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Detailed close up of a futuristic weapon"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuB_SGk_KzGx77KTbRezAFo7qNhUM5IbHxyIOl8tudVyUKc4cU0NGmw0tLXb5B97ETZHAUljbR_txCCWKqPkSDLdQutPMo8u8y1HzqOcHOu3Q0Hv-UO1w6jSP4mA1Rsm5o0Xdl_i9nscnvVlXBz5CbkTp9K0CQ1uOgk-ieOz_FG-cjeH70OFQCeP0Yqppey2Ps1NhHa7DMvpcnuF9JsLxwBIBKLZBQ20v3glIyBHGP61BGNOFABBeXLtYoMB3_1_oatrSzsHheeCUAA');">
+                            </div>
+                        </div>
+                        <div
+                            class="col-span-1 row-span-1 relative group rounded-xl overflow-hidden cursor-pointer border border-white/5">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
+                                data-alt="Neon lit gaming setup room interior"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD7D9sQQ_RHZ3ni7SkX3KkM-xRBUImwY6xUL9Ik8crGgVD7hwaulDKU-Dx3KtKqm_KaNZVkPNzZrjBPgqkHTICKO7-g-dinzrGcXa_rrbq5_BQCZjHx4nFxDztPXkSrx__fVoOWMnlMBGzl3Yp7WHI37ZIvUYq9bHHicuMU0w83zLLJGTfw3KFNL6k1STQn_UvbpPx_h1XY-NN01snAku538GrXA3PjAN-zIhLIg2YCU2-5UbImCrJmiPWw3pUQU9q5USusX-ErtwA');">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-black/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                                <span class="material-symbols-outlined text-white text-3xl">add</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- Features Grid -->
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">featured_play_list</span>
+                        Game Features
+                    </h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="glass-panel p-6 rounded-xl hover:bg-white/5 transition-colors">
+                            <div
+                                class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary mb-4">
+                                <span class="material-symbols-outlined">public</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white mb-2">Massive Open World</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">Explore 6 distinct districts, from
+                                the corporate glass towers to the underground slums. No loading screens.</p>
+                        </div>
+                        <div class="glass-panel p-6 rounded-xl hover:bg-white/5 transition-colors">
+                            <div
+                                class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary mb-4">
+                                <span class="material-symbols-outlined">biotech</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white mb-2">Deep Cyberware</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">Customize your body with
+                                military-grade tech. Enhance reflexes, hack enemies, or transform your arms into blades.
+                            </p>
+                        </div>
+                        <div class="glass-panel p-6 rounded-xl hover:bg-white/5 transition-colors">
+                            <div
+                                class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary mb-4">
+                                <span class="material-symbols-outlined">groups</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white mb-2">Living City</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">NPCs have daily routines. Your
+                                choices ripple through the city, affecting factions and the economy dynamically.</p>
+                        </div>
+                        <div class="glass-panel p-6 rounded-xl hover:bg-white/5 transition-colors">
+                            <div
+                                class="size-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary mb-4">
+                                <span class="material-symbols-outlined">stadia_controller</span>
+                            </div>
+                            <h3 class="text-lg font-bold text-white mb-2">Tactical Combat</h3>
+                            <p class="text-text-secondary text-sm leading-relaxed">Approach missions your way. Go in
+                                guns blazing, use stealth and hacking, or talk your way out of trouble.</p>
+                        </div>
+                    </div>
+                </section>
+                <!-- System Requirements -->
+                <section>
+                    <h2 class="text-2xl font-bold text-white mb-6 flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary">memory</span>
+                        System Requirements
+                    </h2>
+                    <div class="bg-[#261735] rounded-xl border border-white/5 overflow-hidden">
+                        <div class="flex border-b border-white/5">
+                            <button
+                                class="flex-1 py-4 text-sm font-bold text-white border-b-2 border-primary bg-white/5">Recommended</button>
+                            <button
+                                class="flex-1 py-4 text-sm font-bold text-text-secondary hover:text-white transition-colors">Minimum</button>
+                        </div>
+                        <div class="p-6 grid grid-cols-1 md:grid-cols-2 gap-y-6 gap-x-12">
+                            <div>
+                                <p class="text-xs text-text-secondary uppercase tracking-wider mb-1">OS</p>
+                                <p class="text-white font-medium">Windows 10 / 11 (64-bit)</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-text-secondary uppercase tracking-wider mb-1">Processor</p>
+                                <p class="text-white font-medium">Intel Core i7-12700K or AMD Ryzen 7 7800X</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-text-secondary uppercase tracking-wider mb-1">Memory</p>
+                                <div class="flex items-center gap-2">
+                                    <p class="text-white font-medium">32 GB RAM</p>
+                                    <div class="flex-1 h-1.5 bg-white/10 rounded-full max-w-[100px] overflow-hidden">
+                                        <div class="h-full bg-primary w-3/4"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <p class="text-xs text-text-secondary uppercase tracking-wider mb-1">Graphics</p>
+                                <p class="text-white font-medium">NVIDIA RTX 4070 or AMD Radeon RX 7800 XT</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-text-secondary uppercase tracking-wider mb-1">DirectX</p>
+                                <p class="text-white font-medium">Version 12</p>
+                            </div>
+                            <div>
+                                <p class="text-xs text-text-secondary uppercase tracking-wider mb-1">Storage</p>
+                                <p class="text-white font-medium">100 GB available space (SSD required)</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+            <!-- Right Column: Sidebar -->
+            <div class="w-full lg:w-[360px] flex flex-col gap-6 shrink-0">
+                <!-- Game Info Card -->
+                <div class="glass-panel p-6 rounded-xl flex flex-col gap-4 sticky top-24">
+                    <div class="w-full aspect-video rounded-lg overflow-hidden relative mb-2">
+                        <img alt="Game Logo or Key Art" class="w-full h-full object-cover"
+                            data-alt="Abstract cybernetic pattern in purple and blue"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCop-__MwwQ_q8bqYaNHoePWXUeqwa5fXwnpZWaz08MR_6XnbqT4toE2XRLm87DlXlkQvsZUcsVKeLOWABSW2Adfp4l5FbCAu36UUzKLcMfmudjh5-6mm9pUXO7ZNylYgHrTpDV6gaYq7qzAhpOTgMJ5RXtr7h7LMW-h24rLmXXDFhugJszaCOgECMAf_8N2d7MokAZbfSfKt4RwbG9lOS7J7G-RFaOQxlLToCIOoKsHewyHfyXbmE-gOc4vilfOJwEBd-WTrbZf0I" />
+                        <div class="absolute top-2 right-2 bg-black/80 text-white text-xs font-bold px-2 py-1 rounded">
+                            Base Game</div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-text-secondary text-sm">Release Date</span>
+                            <span class="text-white font-medium text-sm">Nov 15, 2024</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-text-secondary text-sm">Developer</span>
+                            <a class="text-primary hover:text-white font-medium text-sm transition-colors" href="#">Neon
+                                Studios</a>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/10 pb-3">
+                            <span class="text-text-secondary text-sm">Publisher</span>
+                            <span class="text-white font-medium text-sm">Global Interactive</span>
+                        </div>
+                        <div class="flex justify-between items-center pb-1">
+                            <span class="text-text-secondary text-sm">Platforms</span>
+                            <div class="flex gap-2 text-white/80">
+                                <span class="material-symbols-outlined text-[20px]"
+                                    title="Windows">desktop_windows</span>
+                                <span class="material-symbols-outlined text-[20px]"
+                                    title="Console">videogame_asset</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex flex-col gap-3 mt-2">
+                        <div class="flex items-center gap-2">
+                            <div
+                                class="flex-1 h-12 bg-[#2d1b3e] rounded border border-white/10 flex items-center justify-between px-3 cursor-pointer hover:border-primary/50 transition-colors">
+                                <span class="text-white font-bold text-sm">Standard Edition</span>
+                                <span class="material-symbols-outlined text-text-secondary text-sm">expand_more</span>
+                            </div>
+                            <div
+                                class="h-12 bg-[#2d1b3e] rounded border border-white/10 flex items-center justify-center px-4 font-bold text-white">
+                                $59.99
+                            </div>
+                        </div>
+                        <button
+                            class="w-full py-3 bg-primary hover:bg-primary/90 text-white font-bold rounded shadow-lg shadow-primary/20 transition-all flex items-center justify-center gap-2">
+                            Add to Cart
+                        </button>
+                        <button
+                            class="w-full py-3 bg-white/5 hover:bg-white/10 text-white font-medium rounded border border-white/10 transition-all flex items-center justify-center gap-2">
+                            <span class="material-symbols-outlined text-sm">card_giftcard</span>
+                            Gift this Game
+                        </button>
+                    </div>
+                    <div class="mt-2 text-xs text-text-secondary text-center">
+                        <p>30-day money back guarantee</p>
+                        <p>Secure payment processed by GameWorld</p>
+                    </div>
+                </div>
+                <!-- DLCs / Addons -->
+                <div class="rounded-xl bg-[#261735] border border-white/5 p-5">
+                    <h3 class="text-white font-bold mb-4 text-sm uppercase tracking-wider">DLC &amp; Add-ons</h3>
+                    <div class="flex flex-col gap-3">
+                        <a class="flex gap-3 group" href="#">
+                            <div class="w-16 h-16 rounded bg-cover bg-center shrink-0" data-alt="Neon texture abstract"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAFGjtDblTi5SkyOGnGCeRg6fgsh70d52Tf5z7AY5HccRyRftgGxjOI8U9fyXcUtThDAzEUjz78VqjUCpq3M--o4urilw5pJiPhzguX0dX7MR5xHeZ9sCyI6ezmOdV0QKfeRYku_hl09Q1yGuRv3etSXxtfhh9wdgg62MuvARXywq5lhTDwmhkoDSrmyud5j7hFVhRBpCYnNdmy2NCnR2xwsLA_gHAqbF5dufM3vK06SDeMcjiDRHCoyWVJSxJ7_1H8QZ8mVRnHqg');">
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <span
+                                    class="text-white text-sm font-medium group-hover:text-primary transition-colors">Neon
+                                    Nights Pack</span>
+                                <span class="text-text-secondary text-xs">$9.99</span>
+                            </div>
+                            <div class="ml-auto flex items-center">
+                                <span
+                                    class="material-symbols-outlined text-white/20 group-hover:text-primary">add_circle</span>
+                            </div>
+                        </a>
+                        <div class="h-px bg-white/5 w-full"></div>
+                        <a class="flex gap-3 group" href="#">
+                            <div class="w-16 h-16 rounded bg-cover bg-center shrink-0"
+                                data-alt="Cybernetic arm blueprint"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCeC9XXnn5DLVaYhECFlNC2lUY21oe50MzikseVPkeBwpiry6ctyyT4a9jDkzLqrBb74iqThnf4hAYqtLqp2-U1pDlJjMDVNN6K4a-S2XH2mCsFkpDNsGyLgyeZFY7j9Q85AjqELqa44AF70zs_fZ34lwa35uXGqQkuOqkfkPp-38VbOpCvM0J53N7eFl5yTNniubrL_Y_73IEjlnN-LkcK_PyDUXCvkp_jv64ZEiCUhzjpgk58vLO_MtrTxFwWkCiBlK7gy4eaQIQ');">
+                            </div>
+                            <div class="flex flex-col justify-center">
+                                <span
+                                    class="text-white text-sm font-medium group-hover:text-primary transition-colors">Cyber-Armory</span>
+                                <span class="text-text-secondary text-xs">$4.99</span>
+                            </div>
+                            <div class="ml-auto flex items-center">
+                                <span
+                                    class="material-symbols-outlined text-white/20 group-hover:text-primary">add_circle</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <!-- Tags -->
+                <div class="flex flex-wrap gap-2">
+                    <a class="px-3 py-1 bg-[#362348] hover:bg-primary/30 text-xs text-white/80 rounded-full transition-colors"
+                        href="#">Singleplayer</a>
+                    <a class="px-3 py-1 bg-[#362348] hover:bg-primary/30 text-xs text-white/80 rounded-full transition-colors"
+                        href="#">Atmospheric</a>
+                    <a class="px-3 py-1 bg-[#362348] hover:bg-primary/30 text-xs text-white/80 rounded-full transition-colors"
+                        href="#">Sci-fi</a>
+                    <a class="px-3 py-1 bg-[#362348] hover:bg-primary/30 text-xs text-white/80 rounded-full transition-colors"
+                        href="#">Great Soundtrack</a>
+                    <a class="px-3 py-1 bg-[#362348] hover:bg-primary/30 text-xs text-white/80 rounded-full transition-colors"
+                        href="#">Story Rich</a>
+                    <a class="px-3 py-1 bg-[#362348] hover:bg-primary/30 text-xs text-white/80 rounded-full transition-colors"
+                        href="#">Action</a>
+                </div>
+            </div>
+        </div>
+        <!-- Similar Games -->
+        <div class="w-full bg-[#130c1a] border-t border-white/5 py-12">
+            <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl font-bold text-white mb-8">More Like This</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                    <!-- Game Card 1 -->
+                    <div class="group cursor-pointer">
+                        <div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-3">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                data-alt="Dark fantasy game environment"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD__iwkTW5UrluToKbPSTqUfvzLPc68JPjzG9usTD8xdsYVsejs4uS2s5UoPYlGQN9VtzIiKI3tEU2OzL7VpO-obbXfP7HxCAN8SxyXMubeLojx-jTmr0qI_WPST7QnDFI8nFKXDn3aiIoNFFBKGR3BNg1I5q_-Lhr7YJsZtXtoVjgRVx2eda11N-pcprl6a_IYvi1If4V6r8TyK25IrfUfK7D7lmiEmmJttRTtjtiXxNz3KpUGuYOIB1DKFTgZT12jCqNqmvaHTNQ');">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
+                                <button
+                                    class="w-full py-2 bg-white text-black font-bold text-sm rounded hover:bg-gray-200">View
+                                    Details</button>
+                            </div>
+                        </div>
+                        <h3 class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">
+                            Shadow Protocol</h3>
+                        <p class="text-text-secondary text-xs">$39.99</p>
+                    </div>
+                    <!-- Game Card 2 -->
+                    <div class="group cursor-pointer">
+                        <div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-3">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                data-alt="Space exploration game scene"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDqJd7xXRf5rsjkuVIPMwPpSybNT_9GOUNLg3atVK1A7FRBz_LV9bDFgd2jFqKyh8HYhZCs_m8I4Q4yOvo_mmjK7Rc_rzencZ_bKvqPmy_GkBqSA5vlQWiNDd2TvjjwxcoOEwfQKyG2F7eFOM2OeAOal7P3_RazqGjPR4Yv8Rtuiac1IESRxrkEyp6m9ikrYdYKhBcrWTOMExTd6Hx1JZmtdwnb9ZAe36Zenh2a_ZEwZ_kbXdcN0N8NA3bFtwnMKXvGPq13hBxwGD4');">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
+                                <button
+                                    class="w-full py-2 bg-white text-black font-bold text-sm rounded hover:bg-gray-200">View
+                                    Details</button>
+                            </div>
+                        </div>
+                        <h3 class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">
+                            Star Void</h3>
+                        <p class="text-text-secondary text-xs">$49.99</p>
+                    </div>
+                    <!-- Game Card 3 -->
+                    <div class="group cursor-pointer">
+                        <div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-3">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                data-alt="Retro arcade game style imagery"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDFHLgETakGLBWq3xnBlIhMDKwL6FRbDQwBLFkK6bCWlkkH3h1kUrmJyn8CJOS_HONEfE6CqkdRhn2wHJzF-zOvJaWUuh_CW4l7KoYfqwm-bdNHwip9M8rvJ4xRVboZUoHq6dnU4lPzZJH9HCtNvdGbSdnBUxTBGXH29EVYOY40HgeVc1BrE8L-juRWE8EIgOKZ7ANdQ2SwLwiNaXLOEr_i389KMNOLD4jTGtx-v9jcFHHFWMVSKL_mN8Bsu0D5xzcSbqHHIgffj-4');">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
+                                <button
+                                    class="w-full py-2 bg-white text-black font-bold text-sm rounded hover:bg-gray-200">View
+                                    Details</button>
+                            </div>
+                        </div>
+                        <h3 class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">
+                            Pixel Raiders</h3>
+                        <div class="flex items-center gap-2">
+                            <span class="bg-primary px-1.5 py-0.5 rounded text-[10px] font-bold text-white">-20%</span>
+                            <p class="text-text-secondary text-xs line-through">$19.99</p>
+                            <p class="text-primary text-xs font-bold">$15.99</p>
+                        </div>
+                    </div>
+                    <!-- Game Card 4 -->
+                    <div class="group cursor-pointer">
+                        <div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-3">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                data-alt="Post apocalyptic wasteland landscape"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA6EpjPBBPefYHU7tuSwBs-jOCxoaDJac5R2vw3FKBWHDZ7RKms_RjFujL5FMp1C4hPAEGQlK5HQ9KxQQyyo6daRewRyW5JPFX2IZKN65OHEC5i9rEDYYn667cWhMSBqx8zjSBdhhTSqQTxxMHU-xAs3IoxR3_RHNSDQT2lIwLoDBjroCRmo8ww3C4WXRxYQLS-keLh7P1PHJ8yrXraND4FyQwJbqaWYSBGSHy1EbX9DWVqtt0xAQUwkLfDB9lM_xPztN5zwhjWaxc');">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
+                                <button
+                                    class="w-full py-2 bg-white text-black font-bold text-sm rounded hover:bg-gray-200">View
+                                    Details</button>
+                            </div>
+                        </div>
+                        <h3 class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">
+                            Dust &amp; Echoes</h3>
+                        <p class="text-text-secondary text-xs">$29.99</p>
+                    </div>
+                    <!-- Game Card 5 -->
+                    <div class="group cursor-pointer hidden lg:block">
+                        <div class="relative aspect-[3/4] rounded-lg overflow-hidden mb-3">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-500 group-hover:scale-105"
+                                data-alt="Futuristic server room or digital cyberspace"
+                                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBwfqHDIT3hqkzyna3LIhYhHKhrinPMRLkBSwvc3c96FEQLwtdOeV6fgJcZ2fK54vYtXRIyy7_PmGeiiJgKmcbC_flDVyaM1_i3cpLnOMD5FV6HxsjSvvoIhV2VymKPs3vLVHyT4hC1GJ1zJWoBVFoLhHUEyvfgkt-bCm5KLAe_7RPFvlifSbvDNaujQCLIlaO4vdQ47krfkpsN19k_YccdTawH6griRSLaQQF9o7e_dJoVfuG83aCf6hv5Bd-FuBMvKHhzTzdQu_A');">
+                            </div>
+                            <div
+                                class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-4">
+                                <button
+                                    class="w-full py-2 bg-white text-black font-bold text-sm rounded hover:bg-gray-200">View
+                                    Details</button>
+                            </div>
+                        </div>
+                        <h3 class="text-white font-medium text-sm truncate group-hover:text-primary transition-colors">
+                            Network: Zero</h3>
+                        <p class="text-text-secondary text-xs">$14.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Footer -->
+        <footer class="bg-[#0f0a14] border-t border-white/5 py-12">
+            <div
+                class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div class="flex items-center gap-2 text-white/50">
+                    <span class="material-symbols-outlined text-3xl">sports_esports</span>
+                    <span class="text-sm font-medium tracking-wide">GAMEWORLD INC © 2024</span>
+                </div>
+                <div class="flex gap-6">
+                    <a class="text-text-secondary hover:text-white text-sm" href="#">Privacy Policy</a>
+                    <a class="text-text-secondary hover:text-white text-sm" href="#">Terms of Service</a>
+                    <a class="text-text-secondary hover:text-white text-sm" href="#">Support</a>
+                    <a class="text-text-secondary hover:text-white text-sm" href="#">Cookie Settings</a>
+                </div>
+                <div class="flex gap-4">
+                    <a class="text-white/40 hover:text-primary transition-colors" href="#"><i
+                            class="fa-brands fa-twitter text-xl"></i></a>
+                    <!-- Font Awesome placeholder used conceptually, replaced with divs if icons not available -->
+                    <div
+                        class="size-8 bg-white/5 rounded flex items-center justify-center text-white/40 hover:text-primary hover:bg-white/10 cursor-pointer">
+                        X</div>
+                    <div
+                        class="size-8 bg-white/5 rounded flex items-center justify-center text-white/40 hover:text-primary hover:bg-white/10 cursor-pointer">
+                        In</div>
+                    <div
+                        class="size-8 bg-white/5 rounded flex items-center justify-center text-white/40 hover:text-primary hover:bg-white/10 cursor-pointer">
+                        Fb</div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+
+</html>
